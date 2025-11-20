@@ -1,4 +1,4 @@
 # Parcial Práctico 2
 
-- Nombre:
-- código:
+- Nombre: Andres Felipe Bolivar Rojas
+- código: 202413014
