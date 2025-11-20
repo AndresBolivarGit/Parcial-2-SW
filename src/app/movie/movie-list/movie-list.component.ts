@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Movie } from '../Movie';
-import { movieData } from '../movieData';
+import { MovieService } from '../movie.service';
 
 @Component({
   selector: 'app-movie-list',
@@ -13,12 +13,18 @@ export class MovieListComponent implements OnInit {
   selected: Boolean = false;
   selectedMovie: Movie | null = null;
 
-  constructor() {}
+  constructor(private movieService: MovieService) {}
 
-  ngOnInit() {
-    this.movies = movieData;
+  getMovies() {
+    this.movieService.getMovies().subscribe((movies: Movie[]) => {
+      this.movies = movies;
+    });
   }
 
+  ngOnInit() {
+    this.getMovies();
+  }
+    
   onSelect(movie: Movie) {
     this.selectedMovie = movie;
     this.selected = true;

@@ -1,0 +1,85 @@
+:root {
+  --fondo-general: #E7C9C0;
+  --navbar-fondo: #ffffff;
+  --navbar-texto: #2A2A2A;
+  --navbar-hover: #F5F5F5;
+  --texto-primario: #2A2A2A;
+  --texto-secundario: #5C5C5C;
+  --footer-fondo: #ffffff;
+  --borde-suave: #E0D5D0;
+}
+
+body {
+  background-color: var(--fondo-general) !important;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: var(--texto-primario);
+}
+
+.navbar {
+  background-color: var(--navbar-fondo) !important;
+  color: var(--navbar-texto);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 0.75rem 1rem;
+}
+
+.navbar-brand {
+  color: var(--navbar-texto) !important;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+.navbar-icon {
+  font-size: 1.8rem;
+}
+
+.nav-link {
+  color: var(--navbar-texto) !important;
+  padding: 0.65rem 1rem !important;
+  border-radius: 6px;
+  transition: 0.25s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  background-color: var(--navbar-hover) !important;
+}
+
+.nav-link.active {
+  background-color: var(--navbar-hover) !important;
+  font-weight: 700;
+}
+
+#principal {
+  margin-top: 2rem;
+  min-height: calc(100vh - 250px);
+}
+
+.page-footer {
+  background-color: var(--footer-fondo) !important;
+  border-top: 1px solid var(--borde-suave);
+  color: var(--texto-secundario);
+  padding: 1rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.page-footer a {
+  color: var(--texto-primario) !important;
+  font-weight: 600;
+}
+
+.navbar .container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+}
+
+.navbar-nav {
+  gap: 2rem; 
+}
+
+.navbar-brand {
+  margin-right: 2rem;
+}

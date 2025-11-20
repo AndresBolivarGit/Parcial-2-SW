@@ -1,3 +1,31 @@
+<div class="container-fluid mt-4">
+  <h1 class="display-6 mb-4">Películas Disponibles</h1>
+
+  <div class="row">
+    <div class="col-md-7">
+      <table class="table table-light table-hover">
+        <thead class="table-bordered">
+          <tr class="table-primary">
+            <th>Poster</th>
+            <th>Título</th>
+            <th>Director</th>
+            <th>Duración (minutos)</th>
+          </tr>
+        </thead>
+        <tbody class="table-secondary">
+          <tr *ngFor="let movie of movies">
+            <td><b>{{movie.poster}}</b></td>
+            <td>{{movie.titulo}}</td>
+            <td>{{movie.director}}</td>
+            <td>{{movie.duracion_minutos}}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+
 <div>
   <div>
     @if (selected) {

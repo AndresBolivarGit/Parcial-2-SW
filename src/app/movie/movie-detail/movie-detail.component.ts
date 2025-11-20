@@ -35,4 +35,5 @@ export class MovieDetailComponent implements OnInit, OnChanges {
       this.safeTrailerUrl = null;
     }
   }
+
 }
